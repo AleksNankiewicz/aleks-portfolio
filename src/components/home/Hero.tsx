@@ -23,7 +23,7 @@ const Hero = () => {
             width={260}
             height={260}
             src={'/images/memojiOne.png'}
-            quality={100}
+            quality={85}
             draggable={false}
           />
         </motion.div>
@@ -35,7 +35,7 @@ const Hero = () => {
           Cześć, Jestem <span className="text-violet-700">Aleks</span>
         </motion.h1>
         <motion.p
-          className="font-medium sm:text-xl text-base sm:mt-0 mt-2  md:w-[729px]"
+          className="font-medium sm:text-xl text-base  mt-2  md:w-[729px]"
           initial={{ opacity: 0, y: 100 }}
           animate={{ opacity: 1, y: 0 }}
         >
@@ -49,7 +49,7 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
         >
           <Link passHref href={'/projects'}>
-            <Button variant={'gooeyLeft'} className="text-xl py-4">
+            <Button variant={'gooeyLeft'} className="text-xl py-4 ">
               Zobacz moje projekty
             </Button>
           </Link>

@@ -53,17 +53,17 @@ const headers = [
         title: 'Github',
         href: 'https://github.com/AleksNankiewicz',
       },
-      {
-        title: 'Facebook',
-        href: 'https://www.facebook.com/aleks.nankiewicz',
-      },
-      {
-        title: 'Instagram',
-        href: 'https://www.instagram.com/aleks_nankiewicz/',
-      },
+      // {
+      //   title: 'Facebook',
+      //   href: 'https://www.facebook.com/aleks.nankiewicz',
+      // },
+      // {
+      //   title: 'Instagram',
+      //   href: 'https://www.instagram.com/aleks_nankiewicz/',
+      // },
       {
         title: 'Email',
-        href: 'mailto:boryn.nankiewicz@vp.pl',
+        href: 'mailto:aleks@nankiewicz.dev',
       },
     ],
   },
@@ -81,7 +81,7 @@ const Footer = () => {
         src={'/images/HeaderGradient.png'}
       />
       <div className="flex sm:flex-row-reverse flex-col sm:items-end sm:justify-between">
-        <div className="flex sm:flex-row flex-col sm:items-center justify-end sm:gap-24 gap-16 ">
+        <div className="flex sm:flex-row flex-col  justify-end sm:gap-24 gap-16 ">
           {headers.map(({ title, links }, index) => (
             <div key={index} className="flex flex-col gap-8">
               <h1 className="font-bold">{title}</h1>
@@ -96,7 +96,7 @@ const Footer = () => {
           ))}
         </div>
         <div className="mt-12">
-          <p>© 2024 Aleks Nankiewicz.</p>
+          <p>© 2027 Aleks Nankiewicz.</p>
         </div>
       </div>
     </main>

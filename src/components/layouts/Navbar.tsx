@@ -57,16 +57,16 @@ const socials = [
     path: 'https://github.com/AleksNankiewicz',
     icon: <FaGithub size={20} />,
   },
-  {
-    title: 'Facebook',
-    path: 'https://www.facebook.com/aleks.nankiewicz',
-    icon: <FaFacebook size={20} />,
-  },
-  {
-    title: 'Instagram',
-    path: 'https://www.instagram.com/aleks_nankiewicz/',
-    icon: <FaInstagram size={20} />,
-  },
+  // {
+  //   title: 'Facebook',
+  //   path: 'https://www.facebook.com/aleks.nankiewicz',
+  //   icon: <FaFacebook size={20} />,
+  // },
+  // {
+  //   title: 'Instagram',
+  //   path: 'https://www.instagram.com/aleks_nankiewicz/',
+  //   icon: <FaInstagram size={20} />,
+  // },
 ] as const
 
 const Navbar = () => {
@@ -108,7 +108,7 @@ const Navbar = () => {
     <header className="z-[999] relative">
       <motion.div
         className={cn(
-          'w-[90%] md:w-[85%] lg:w-[80%] max-w-[1024px]   flex sm:justify-between justify-center fixed top-4  border  dark:text-muted text-black dark:text-white  font-medium  text-base bg-opacity-80 fixed-blur  p-3 rounded-xl bg-white/20 dark:bg-black/20  border-white/10 '
+          'w-[90%] md:w-[85%] lg:w-[80%] max-w-[1024px]   flex sm:justify-between justify-center fixed top-4  border  dark:text-muted text-black dark:text-white  font-medium  text-base bg-opacity-80 fixed-blur  p-3 rounded-xl bg-white/20 dark:bg-black/20  border-white/10 ',
           // !visible && ' top-[-100px]'
         )}
         initial={{ y: -40, opacity: 0 }}
@@ -122,7 +122,7 @@ const Navbar = () => {
             href={'/'}
             className={cn(
               currentPage == '/' && 'text-white ',
-              'py-2 px-3 sm:py-2 sm:px-2 rounded-xl relative duration-300 transition-colors'
+              'py-2 px-3 sm:py-2 sm:px-2 rounded-xl relative duration-300 transition-colors',
             )}
           >
             <p className="hidden md:block">Głowna</p>
@@ -150,7 +150,7 @@ const Navbar = () => {
               <div
                 className={cn(
                   currentPage == header.path && 'text-white ',
-                  'py-2 px-3 sm:py-2 sm:px-2 rounded-xl relative duration-300 transition-colors'
+                  'py-2 px-3 sm:py-2 sm:px-2 rounded-xl relative duration-300 transition-colors',
                 )}
               >
                 <p className="hidden sm:block">{header.title}</p>

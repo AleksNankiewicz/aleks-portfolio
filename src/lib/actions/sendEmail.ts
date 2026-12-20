@@ -14,7 +14,7 @@ export const sendEmail = async (values: z.infer<typeof contactFormSchema>) => {
   try {
     await resend.emails.send({
       from: 'Formularz Kontaktowy <onboarding@resend.dev>',
-      to: 'boryn.nankiewicz@vp.pl',
+      to: 'aleks@nankiewicz.dev',
       subject: values.subject || 'Wiadomość z formularza ze strony portfolio',
       reply_to: values.email,
       react: React.createElement(ContactFormEmail, {

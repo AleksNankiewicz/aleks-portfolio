@@ -14,7 +14,7 @@ const ContactSection = () => {
     <p>
       Jeśli chcesz się ze mną skontaktować, napisz na{' '}
       <Link
-        href={'mailto:boryn.nankiewicz@vp.pl'}
+        href={'mailto:aleks@nankiewicz.dev'}
         className="font-bold underline"
       >
         mój adres e-mail
@@ -28,24 +28,6 @@ const ContactSection = () => {
         rel="noopener noreferrer"
       >
         GitHubie
-      </Link>
-      . A jeśli wolisz być na bieżąco z moimi działaniami, śledź mnie na{' '}
-      <Link
-        href={'https://www.facebook.com/aleks.nankiewicz'}
-        className="font-bold underline"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Facebooku
-      </Link>{' '}
-      lub{' '}
-      <Link
-        href={'https://www.instagram.com/aleks_nankiewicz/'}
-        className="font-bold underline"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Instagramie
       </Link>
       .
     </p>

@@ -6,8 +6,8 @@ export const knowMeData: TKnowMe[] = [
     description: 'Kim jestem i co robię',
     href: '/aboutMe',
     image: '/images/memojiOne.png',
-    imageWidth: 260,
-    imageHeight: 260,
+    imageWidth: 170,
+    imageHeight: 170,
   },
   {
     title: 'Umiejętności',

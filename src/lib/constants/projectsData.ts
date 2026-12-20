@@ -43,6 +43,6 @@ export const projectsData: TProjectCard[] = [
     logo: '/images/agma-logo.png',
     imagePosition: 'right',
     imageDeviceType: 'desktop',
-    siteHref: 'https://www.agma-outlet.pl/',
+    siteHref: 'https://agma-shop.vercel.app',
   },
 ]
